@@ -175,10 +175,10 @@ AZ-900 — Microsoft Azure Fundamentals · WEB-RTA · AD-RTS · CRTOM · CLFP ·
 ## `htop` — GitHub at a glance
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=prithakdas&show_icons=true&hide_border=true&theme=merko&rank_icon=github" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prithakdas&layout=compact&hide_border=true&theme=merko" alt="Top languages"/>
+<img height="165" src="./profile/stats.svg" alt="GitHub stats"/>
+<img height="165" src="./profile/top-langs.svg" alt="Top languages"/>
 <br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=prithakdas&hide_border=true&theme=merko" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com/?user=prithakdas&hide_border=true&theme=merko" alt="GitHub contribution streak"/>
 </div>
 
 ## `whois prithakdas` — Connect
