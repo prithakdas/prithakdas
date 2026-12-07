@@ -176,6 +176,8 @@ AZ-900 — Microsoft Azure Fundamentals · WEB-RTA · AD-RTS · CRTOM · CLFP ·
 
 <div align="center">
 
+<img src="https://streak-stats.demolab.com/?user=prithakdas&theme=merko&hide_border=true" alt="Prithak Das GitHub contribution streak" width="75%"/>
+
 **GitHub activity · Repositories · Languages**
 
 [View contribution activity](https://github.com/prithakdas) · [Explore repositories](https://github.com/prithakdas?tab=repositories) · [View language breakdown](https://github.com/prithakdas?tab=repositories)
