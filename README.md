@@ -175,8 +175,7 @@ AZ-900 — Microsoft Azure Fundamentals · WEB-RTA · AD-RTS · CRTOM · CLFP ·
 ## `htop` — GitHub at a glance
 
 <div align="center">
-<img height="165" src="./profile/stats.svg" alt="GitHub stats"/>
-<img height="165" src="./profile/top-langs.svg" alt="Top languages"/>
+<img src="./profile/metrics.svg" width="100%" alt="GitHub statistics and top languages"/>
 <br/>
 <img src="https://streak-stats.demolab.com/?user=prithakdas&hide_border=true&theme=merko" alt="GitHub contribution streak"/>
 </div>
